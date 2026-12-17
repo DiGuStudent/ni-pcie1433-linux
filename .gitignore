@@ -1,0 +1,23 @@
+# Build artifacts
+pcie1433_cli
+libpcie1433.so
+*.o
+*.a
+*.so
+*.so.*
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# FPGA bitstream firmware (user-supplied, never commit)
+*.dat
+*.bit
+
+# Captured images / test dumps
+*.pgm
+*.raw
+*.png
+*.tif
+*.tiff
+*.log
