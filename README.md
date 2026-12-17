@@ -2,6 +2,8 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
+[简体中文](README.md) | [English](README_EN.md)
+
 原生 Linux 用户态 **NI PCIe-1433** Camera Link 图像采集卡驱动与 SDK（基于 Linux `vfio-pci` + Type1 IOMMU + VFIO MSI + 多块链式循环 Scatter-Gather DMA），**无需编译内核模块**，即编即用。
 
 > **开源协议**：MIT License，详见 [LICENSE](LICENSE)。  
